@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.topo{
+  background-image: url(../img/Figura1_Exemplo-pratico.jpg);
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+}
+
+.container-principal{
+  padding: 100px 20px;
+  background-color: #121212;
+  color: #fff;
+}
+
+.container-principal h1{
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+  text-decoration: underline;
+}
+
+.secao-divulgacao{
+  border: 5px solid #ad600c;
+  max-width: 1024px;
+  text-align: center;
+  border-radius: 8px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+}
+
+.secao-divulgacao img{
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+}
+
+.subcontainer-informativo{
+  padding: 20px;
+}
+
+.subcontainer-informativo h2{
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.subcontainer-informativo p{
+  max-width: 768px;
+  margin: 0 auto;
+}
+
